@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>TeddyBear Search</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #202124;
+    }
+    header {
+      display: flex;
+      justify-content: flex-end;
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+    header a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #202124;
+    }
+    header a:hover { text-decoration: underline; }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 10px;
+    }
+    .logo {
+      font-size: 80px;
+      font-weight: bold;
+      margin-bottom: 30px;
+      font-family: "Product Sans", Arial, sans-serif;
+      text-align: center;
+    }
+    .logo span:nth-child(1){ color:#4285F4 }
+    .logo span:nth-child(2){ color:#DB4437 }
+    .logo span:nth-child(3){ color:#F4B400 }
+    .logo span:nth-child(4){ color:#4285F4 }
+    .logo span:nth-child(5){ color:#0F9D58 }
+    .logo span:nth-child(6){ color:#DB4437 }
+    .search-box {
+      display: flex;
+      border: 1px solid #dadce0;
+      border-radius: 24px;
+      padding: 8px 16px;
+      width: 500px;
+      max-width: 100%;
+      background: #fff;
+    }
+    .search-box input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      background: transparent;
+      color: inherit;
+    }
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .buttons button {
+      margin: 5px;
+      padding: 10px 20px;
+      border: 1px solid #f8f9fa;
+      background: #f8f9fa;
+      cursor: pointer;
+      border-radius: 4px;
+      color: #3c4043;
+    }
+    .buttons button:hover {
+      border: 1px solid #dadce0;
+    }
+    footer {
+      background: #f2f2f2;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #70757a;
+    }
+
+    /* واکنش‌گرا */
+    @media (max-width: 768px) {
+      .logo { font-size: 60px; }
+      .search-box { width: 90%; }
+    }
+    @media (max-width: 480px) {
+      .logo { font-size: 40px; }
+      .search-box { width: 100%; }
+      .buttons button { flex: 1; }
+    }
+
+    /* حالت تاریک */
+    @media (prefers-color-scheme: dark) {
+      body { background: #202124; color: #e8eaed; }
+      header a { color: #e8eaed; }
+      .search-box { background: #303134; border-color: #3c4043; }
+      .buttons button { background: #303134; border-color: #303134; color: #e8eaed; }
+      .buttons button:hover { border-color: #5f6368; }
+      footer { background: #171717; color: #9aa0a6; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#">Gmail</a>
+    <a href="#">Images</a>
+    <a href="#">Sign in</a>
+  </header>
+  <main>
+    <div class="logo">
+      <span>T</span><span>e</span><span>d</span><span>d</span><span>y</span><span>Bear</span>
+    </div>
+    <div class="search-box">
+      <input type="text" placeholder="جستجو کنید...">
+    </div>
+    <div class="buttons">
+      <button>Search</button>
+      <button>I'm Feeling Lucky</button>
+    </div>
+  </main>
+  <footer>
+    © 2025 TeddyBear.com
+  </footer>
+</body>
+</html>
